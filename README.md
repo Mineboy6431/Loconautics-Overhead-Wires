@@ -60,6 +60,8 @@ JDK 21 nötig. Falls die Auflösung scheitert: Versionen in `gradle.properties` 
 ## GitHub Actions
 
 - **Build** (`build.yml`): läuft bei Push auf `main`, Pull Requests und manuell, lädt das Jar als Artefakt hoch.
+  Bei Fehlern erscheinen Compiler-Fehler als Annotationen (mit Datei und Zeile) und im Job-Summary des Runs
+  (Actions → Run öffnen → Summary); das komplette Log liegt als Artefakt `build-log` bereit.
 - **Release** (`release.yml`): läuft bei einem Tag `v*`, baut, legt ein GitHub-Release mit dem Jar an und
   veröffentlicht optional auf Modrinth.
 
