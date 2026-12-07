@@ -32,5 +32,9 @@ public class LocoElectrics {
                 Capabilities.EnergyStorage.BLOCK,
                 ModBlockEntities.MOTOR.get(),
                 (be, side) -> be.getEnergy());
+        event.registerBlockEntity(
+                Capabilities.EnergyStorage.BLOCK,
+                ModBlockEntities.MODULAR_MOTOR.get(),
+                (be, side) -> be.getEnergy());
     }
 }

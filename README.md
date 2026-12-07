@@ -15,6 +15,19 @@ Die Motoren laufen, solange sie pro Tick genug FE bekommen (Werte in `MotorSize.
 Jede Mod, die FE in Nachbarblöcke schiebt, kann sie also schon jetzt versorgen.
 Rotierende Shaft-Animation (Flywheel-Visual) fehlt noch, die Welle ist ein statisches Modell.
 
+## Modularer Elektromotor
+
+Benachbarte Blöcke schließen sich automatisch zu einem Quader zusammen, ähnlich dem Item Vault:
+zwei Kanten gleich lang (das Quadrat, max. 3) und die dritte (Länge) max. 5, also von 1x1x1 bis 3x3x5.
+Nicht passende Formen bleiben getrennt, erst ein vollständiger gültiger Quader verbindet sich
+(z. B. 2x2: erst drei Blöcke als L bleiben einzeln, der vierte schließt das Quadrat).
+
+- Die Welle sitzt mittig an der Stirnseite; bei Nicht-Würfeln an der Längsachse (positive Seite), bei Würfeln in Richtung des Eckblocks.
+- Pro Block: 16 SU/RPM bei 128 RPM und 128 FE/t (`ModularMotorStats.java`), Gesamtleistung = Blockanzahl x Wert.
+- FE kann in jeden Block der Gruppe eingespeist werden.
+- Beim Umgruppieren (Block setzen/entfernen) geht der FE-Puffer teilweise verloren.
+- Noch keine Connected Textures, jeder Block sieht einzeln aus.
+
 ## Bauen
 
 ```bash

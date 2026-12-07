@@ -16,4 +16,7 @@ public class ModItems {
             ITEMS.register("motor_medium", () -> new BlockItem(ModBlocks.MOTOR_MEDIUM.get(), new Item.Properties()));
     public static final DeferredItem<BlockItem> MOTOR_LARGE =
             ITEMS.register("motor_large", () -> new BlockItem(ModBlocks.MOTOR_LARGE.get(), new Item.Properties()));
+
+    public static final DeferredItem<BlockItem> MODULAR_MOTOR =
+            ITEMS.register("modular_motor", () -> new BlockItem(ModBlocks.MODULAR_MOTOR.get(), new Item.Properties()));
 }

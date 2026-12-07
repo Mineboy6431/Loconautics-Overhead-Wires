@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" S ", "ECE", " R "],
+  "key": {
+    "S": {"item": "create:shaft"},
+    "E": {"item": "create:electron_tube"},
+    "C": {"item": "create:brass_casing"},
+    "R": {"item": "minecraft:redstone"}
+  },
+  "result": {"id": "locoelectrics:modular_motor", "count": 1}
+}

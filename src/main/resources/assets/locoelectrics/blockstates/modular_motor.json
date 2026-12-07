@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,output=false": { "model": "locoelectrics:block/modular_motor" },
+    "facing=east,output=false":  { "model": "locoelectrics:block/modular_motor" },
+    "facing=south,output=false": { "model": "locoelectrics:block/modular_motor" },
+    "facing=west,output=false":  { "model": "locoelectrics:block/modular_motor" },
+    "facing=up,output=false":    { "model": "locoelectrics:block/modular_motor" },
+    "facing=down,output=false":  { "model": "locoelectrics:block/modular_motor" },
+    "facing=north,output=true": { "model": "locoelectrics:block/modular_motor_output" },
+    "facing=east,output=true":  { "model": "locoelectrics:block/modular_motor_output", "y": 90 },
+    "facing=south,output=true": { "model": "locoelectrics:block/modular_motor_output", "y": 180 },
+    "facing=west,output=true":  { "model": "locoelectrics:block/modular_motor_output", "y": 270 },
+    "facing=up,output=true":    { "model": "locoelectrics:block/modular_motor_output", "x": 270 },
+    "facing=down,output=true":  { "model": "locoelectrics:block/modular_motor_output", "x": 90 }
+  }
+}

@@ -1,6 +1,7 @@
 package com.locoelectrics.content.motor;
 
 import com.locoelectrics.LocoElectrics;
+import com.locoelectrics.content.modular.ModularMotorBlockEntity;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -17,4 +18,9 @@ public class ModBlockEntities {
                     ModBlocks.MOTOR_SMALL.get(),
                     ModBlocks.MOTOR_MEDIUM.get(),
                     ModBlocks.MOTOR_LARGE.get()).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ModularMotorBlockEntity>> MODULAR_MOTOR =
+            BLOCK_ENTITIES.register("modular_motor", () -> BlockEntityType.Builder.of(
+                    (pos, state) -> new ModularMotorBlockEntity(ModBlockEntities.MODULAR_MOTOR.get(), pos, state),
+                    ModBlocks.MODULAR_MOTOR.get()).build(null));
 }

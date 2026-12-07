@@ -2,5 +2,6 @@
   "itemGroup.locoelectrics": "Loconautics Electrics",
   "block.locoelectrics.motor_small": "Small Electric Motor",
   "block.locoelectrics.motor_medium": "Medium Electric Motor",
-  "block.locoelectrics.motor_large": "Large Electric Motor"
+  "block.locoelectrics.motor_large": "Large Electric Motor",
+  "block.locoelectrics.modular_motor": "Modular Electric Motor"
 }
