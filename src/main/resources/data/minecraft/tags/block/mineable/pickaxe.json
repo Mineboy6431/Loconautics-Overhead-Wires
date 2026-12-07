@@ -3,6 +3,11 @@
     "locoelectrics:motor_small",
     "locoelectrics:motor_medium",
     "locoelectrics:motor_large",
-    "locoelectrics:modular_motor"
+    "locoelectrics:modular_motor",
+    "locoelectrics:catenary_mast",
+    "locoelectrics:catenary_holder",
+    "locoelectrics:pantograph_small",
+    "locoelectrics:pantograph_medium",
+    "locoelectrics:pantograph_large"
   ]
 }

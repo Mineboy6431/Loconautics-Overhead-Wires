@@ -3,5 +3,17 @@
   "block.locoelectrics.motor_small": "Kleiner Elektromotor",
   "block.locoelectrics.motor_medium": "Mittlerer Elektromotor",
   "block.locoelectrics.motor_large": "Großer Elektromotor",
-  "block.locoelectrics.modular_motor": "Modularer Elektromotor"
+  "block.locoelectrics.modular_motor": "Modularer Elektromotor",
+  "block.locoelectrics.catenary_mast": "Oberleitungsmast",
+  "block.locoelectrics.catenary_holder": "Leitungshalter",
+  "item.locoelectrics.catenary_wire": "Fahrdraht",
+  "block.locoelectrics.pantograph_small": "Kleiner Stromabnehmer",
+  "block.locoelectrics.pantograph_medium": "Mittlerer Stromabnehmer",
+  "block.locoelectrics.pantograph_large": "Großer Stromabnehmer",
+  "message.locoelectrics.wire_start": "Erster Halter gewählt, klicke den zweiten an",
+  "message.locoelectrics.wire_connected": "Draht verbunden",
+  "message.locoelectrics.wire_cancel": "Abgebrochen",
+  "message.locoelectrics.wire_too_far": "Halter sind zu weit entfernt (max. 32 Blöcke)",
+  "message.locoelectrics.wire_exists": "Diese Halter sind bereits verbunden",
+  "message.locoelectrics.wire_removed": "Drähte entfernt"
 }

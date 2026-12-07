@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    " M "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "locoelectrics:catenary_mast"
+    }
+  },
+  "result": {
+    "id": "locoelectrics:catenary_holder",
+    "count": 1
+  }
+}

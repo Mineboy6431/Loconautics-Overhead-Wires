@@ -8,7 +8,7 @@ später Oberleitungen mit Stromabnehmer.
 | Phase | Inhalt | Status |
 |---|---|---|
 | 1 | Motoren klein / mittel / groß, FE-Anbindung (NeoForge Energy) | Gerüst, **nie kompiliert** |
-| 2 | Oberleitungen, Masten, Stromabnehmer für Sable-Waggons | offen |
+| 2 | Oberleitungen, Halter, Stromabnehmer (3 Größen) | umgesetzt, ungetestet |
 | 3 | Adapter für New Age / Power Grid / TFMG | offen (Mod-Eigenheiten noch zu prüfen) |
 
 Die Motoren laufen, solange sie pro Tick genug FE bekommen (Werte in `MotorSize.java`).
@@ -27,6 +27,24 @@ Nicht passende Formen bleiben getrennt, erst ein vollständiger gültiger Quader
 - FE kann in jeden Block der Gruppe eingespeist werden.
 - Beim Umgruppieren (Block setzen/entfernen) geht der FE-Puffer teilweise verloren.
 - Noch keine Connected Textures, jeder Block sieht einzeln aus.
+
+## Oberleitungen und Stromabnehmer
+
+**Aufbau der Leitung:** Mast (`Catenary Mast`) stapeln, oben einen `Catenary Holder` setzen (Arm zeigt in Blickrichtung,
+Rechtsklick mit leerer Hand stellt die Auslegerlänge 1-3 ein). Mit dem `Catenary Wire` erst auf den einen,
+dann auf den anderen Halter klicken (max. 32 Blöcke, verbraucht 1 Draht). Schleichen + Klick löst die Drähte eines Halters
+(Drähte fallen zurück).
+
+**Aussehen:** gerader Kupfer-Fahrdraht mit leichtem Seitenversatz von Mast zu Mast, darüber ein durchhängendes Tragseil,
+dazwischen Hänger im Abstand von ca. 2,5 Blöcken. Der Fahrdraht hängt 0,15 Blöcke über der Unterkante des Halterblocks.
+
+**Strom:** Jeder Halter nimmt FE aus Nachbarblöcken an (Kabel, Generatoren, ...). Alle über Drähte verbundenen Halter teilen
+sich den Vorrat (je 200.000 FE pro Halter).
+
+**Stromabnehmer** (klein / mittel / groß, nur Optik und Arbeitshöhe 1,5 / 2,2 / 3,0 Blöcke über der Sockelplatte):
+Blickrichtung beim Setzen = Fahrtrichtung. Bei Kontakt mit dem Fahrdraht schiebt der Stromabnehmer bis zu 8192 FE/t in
+angrenzende Blöcke mit FE-Anschluss (z. B. modularer Motor). Mit Redstone-Signal fährt er sichtbar ein und nimmt keinen Strom mehr ab.
+Auf Sable-Zügen wird die Position per Reflection in Weltkoordinaten umgerechnet (`SableCompat`).
 
 ## Bauen
 

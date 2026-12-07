@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "arm=0,facing=north": {
+      "model": "locoelectrics:block/catenary_holder_0"
+    },
+    "arm=0,facing=east": {
+      "model": "locoelectrics:block/catenary_holder_0",
+      "y": 90
+    },
+    "arm=0,facing=south": {
+      "model": "locoelectrics:block/catenary_holder_0",
+      "y": 180
+    },
+    "arm=0,facing=west": {
+      "model": "locoelectrics:block/catenary_holder_0",
+      "y": 270
+    },
+    "arm=1,facing=north": {
+      "model": "locoelectrics:block/catenary_holder_1"
+    },
+    "arm=1,facing=east": {
+      "model": "locoelectrics:block/catenary_holder_1",
+      "y": 90
+    },
+    "arm=1,facing=south": {
+      "model": "locoelectrics:block/catenary_holder_1",
+      "y": 180
+    },
+    "arm=1,facing=west": {
+      "model": "locoelectrics:block/catenary_holder_1",
+      "y": 270
+    },
+    "arm=2,facing=north": {
+      "model": "locoelectrics:block/catenary_holder_2"
+    },
+    "arm=2,facing=east": {
+      "model": "locoelectrics:block/catenary_holder_2",
+      "y": 90
+    },
+    "arm=2,facing=south": {
+      "model": "locoelectrics:block/catenary_holder_2",
+      "y": 180
+    },
+    "arm=2,facing=west": {
+      "model": "locoelectrics:block/catenary_holder_2",
+      "y": 270
+    }
+  }
+}

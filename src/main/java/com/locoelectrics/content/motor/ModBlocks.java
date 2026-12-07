@@ -1,7 +1,11 @@
 package com.locoelectrics.content.motor;
 
 import com.locoelectrics.LocoElectrics;
+import com.locoelectrics.content.catenary.CatenaryMastBlock;
+import com.locoelectrics.content.catenary.WireHolderBlock;
 import com.locoelectrics.content.modular.ModularMotorBlock;
+import com.locoelectrics.content.pantograph.PantographBlock;
+import com.locoelectrics.content.pantograph.PantographSize;
 
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -22,6 +26,28 @@ public class ModBlocks {
                     .strength(3.5f, 6.0f)
                     .sound(SoundType.METAL)
                     .requiresCorrectToolForDrops()));
+
+    private static BlockBehaviour.Properties metal() {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.METAL)
+                .strength(2.5f, 5.0f)
+                .sound(SoundType.METAL)
+                .noOcclusion()
+                .requiresCorrectToolForDrops();
+    }
+
+    public static final DeferredBlock<CatenaryMastBlock> CATENARY_MAST =
+            BLOCKS.register("catenary_mast", () -> new CatenaryMastBlock(metal()));
+    public static final DeferredBlock<WireHolderBlock> CATENARY_HOLDER =
+            BLOCKS.register("catenary_holder", () -> new WireHolderBlock(metal()));
+
+    public static final DeferredBlock<PantographBlock> PANTOGRAPH_SMALL = registerPantograph(PantographSize.SMALL);
+    public static final DeferredBlock<PantographBlock> PANTOGRAPH_MEDIUM = registerPantograph(PantographSize.MEDIUM);
+    public static final DeferredBlock<PantographBlock> PANTOGRAPH_LARGE = registerPantograph(PantographSize.LARGE);
+
+    private static DeferredBlock<PantographBlock> registerPantograph(PantographSize size) {
+        return BLOCKS.register(size.id(), () -> new PantographBlock(metal(), size));
+    }
 
     private static DeferredBlock<MotorBlock> register(MotorSize size) {
         return BLOCKS.register(size.id(), () -> new MotorBlock(

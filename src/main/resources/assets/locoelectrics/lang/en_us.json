@@ -3,5 +3,17 @@
   "block.locoelectrics.motor_small": "Small Electric Motor",
   "block.locoelectrics.motor_medium": "Medium Electric Motor",
   "block.locoelectrics.motor_large": "Large Electric Motor",
-  "block.locoelectrics.modular_motor": "Modular Electric Motor"
+  "block.locoelectrics.modular_motor": "Modular Electric Motor",
+  "block.locoelectrics.catenary_mast": "Catenary Mast",
+  "block.locoelectrics.catenary_holder": "Catenary Holder",
+  "item.locoelectrics.catenary_wire": "Catenary Wire",
+  "block.locoelectrics.pantograph_small": "Small Pantograph",
+  "block.locoelectrics.pantograph_medium": "Medium Pantograph",
+  "block.locoelectrics.pantograph_large": "Large Pantograph",
+  "message.locoelectrics.wire_start": "First holder selected, click the second one",
+  "message.locoelectrics.wire_connected": "Wire connected",
+  "message.locoelectrics.wire_cancel": "Wire cancelled",
+  "message.locoelectrics.wire_too_far": "Holders are too far apart (max. 32 blocks)",
+  "message.locoelectrics.wire_exists": "These holders are already connected",
+  "message.locoelectrics.wire_removed": "Wires removed"
 }
