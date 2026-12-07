@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "locoelectrics:block/motor_medium" },
+    "facing=east":  { "model": "locoelectrics:block/motor_medium", "y": 90 },
+    "facing=south": { "model": "locoelectrics:block/motor_medium", "y": 180 },
+    "facing=west":  { "model": "locoelectrics:block/motor_medium", "y": 270 },
+    "facing=up":    { "model": "locoelectrics:block/motor_medium", "x": 270 },
+    "facing=down":  { "model": "locoelectrics:block/motor_medium", "x": 90 }
+  }
+}

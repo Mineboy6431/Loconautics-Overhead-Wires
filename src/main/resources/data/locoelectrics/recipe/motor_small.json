@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" S ", "RCR", " I "],
+  "key": {
+    "S": {"item": "create:shaft"},
+    "R": {"item": "minecraft:redstone"},
+    "C": {"item": "create:andesite_casing"},
+    "I": {"item": "minecraft:copper_ingot"}
+  },
+  "result": {"id": "locoelectrics:motor_small", "count": 1}
+}

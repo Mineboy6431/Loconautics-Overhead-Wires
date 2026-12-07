@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" S ", "ECE", " I "],
+  "key": {
+    "S": {"item": "create:shaft"},
+    "E": {"item": "create:electron_tube"},
+    "C": {"item": "create:brass_casing"},
+    "I": {"item": "minecraft:iron_ingot"}
+  },
+  "result": {"id": "locoelectrics:motor_medium", "count": 1}
+}

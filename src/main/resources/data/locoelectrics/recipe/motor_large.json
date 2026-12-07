@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" S ", "PCP", " I "],
+  "key": {
+    "S": {"item": "create:shaft"},
+    "P": {"item": "create:precision_mechanism"},
+    "C": {"item": "create:railway_casing"},
+    "I": {"item": "minecraft:netherite_ingot"}
+  },
+  "result": {"id": "locoelectrics:motor_large", "count": 1}
+}

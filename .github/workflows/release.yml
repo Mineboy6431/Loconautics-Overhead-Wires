@@ -1,0 +1,50 @@
+name: Release
+
+# Wird ausgeloest, wenn ein Tag wie v0.1.0 gepusht wird.
+on:
+  push:
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.10.2
+
+      - name: Build
+        run: gradle build --stacktrace
+
+      - name: GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/libs/*.jar
+          generate_release_notes: true
+
+      # Nur aktiv, wenn die Repository-Variable MODRINTH_ID gesetzt ist.
+      - name: Publish to Modrinth
+        if: ${{ startsWith(github.ref, 'refs/tags/') && vars.MODRINTH_ID != '' }}
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          modrinth-id: ${{ vars.MODRINTH_ID }}
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          files: build/libs/*.jar
+          loaders: neoforge
+          game-versions: 1.21.1
+          version-type: release
+          changelog: See the GitHub release notes.
+          dependencies: |
+            create(required){modrinth:LNytGWDc}
