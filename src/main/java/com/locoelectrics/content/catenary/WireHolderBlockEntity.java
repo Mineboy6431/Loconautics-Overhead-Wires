@@ -103,7 +103,6 @@ public class WireHolderBlockEntity extends BlockEntity {
         super.setRemoved();
     }
 
-    @Override
     public AABB getRenderBoundingBox() {
         AABB box = new AABB(worldPosition).inflate(2);
         for (BlockPos p : connections) box = box.minmax(new AABB(p).inflate(2));
@@ -113,7 +112,7 @@ public class WireHolderBlockEntity extends BlockEntity {
     @Override
     protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
         super.saveAdditional(tag, registries);
-        tag.putLongArray("Connections", connections.stream().mapToLong(BlockPos::asLong).toArray());
+        tag.putLongArray("Connections", connections.stream().mapToLong(p -> p.asLong()).toArray());
         tag.putInt("Energy", buffer.getEnergyStored());
     }
 

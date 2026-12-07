@@ -159,7 +159,6 @@ public class PantographBlockEntity extends BlockEntity {
 
     // ------------------------------------------------------------ Speichern / Sync
 
-    @Override
     public AABB getRenderBoundingBox() {
         return new AABB(worldPosition).inflate(3.5);
     }

@@ -23,6 +23,10 @@ public class PantographRenderer implements BlockEntityRenderer<PantographBlockEn
 
     public PantographRenderer(BlockEntityRendererProvider.Context context) {}
 
+    public net.minecraft.world.phys.AABB getRenderBoundingBox(PantographBlockEntity be) {
+        return be.getRenderBoundingBox();
+    }
+
     @Override
     public boolean shouldRenderOffScreen(PantographBlockEntity be) {
         return true;

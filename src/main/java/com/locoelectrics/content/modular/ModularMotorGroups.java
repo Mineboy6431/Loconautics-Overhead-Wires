@@ -34,9 +34,9 @@ public final class ModularMotorGroups {
     private static final int GROUP_LIMIT = 64;
 
     private static final Comparator<BlockPos> ORDER = Comparator
-            .comparingInt(BlockPos::getY)
-            .thenComparingInt(BlockPos::getZ)
-            .thenComparingInt(BlockPos::getX);
+            .comparingInt((BlockPos p) -> p.getY())
+            .thenComparingInt((BlockPos p) -> p.getZ())
+            .thenComparingInt((BlockPos p) -> p.getX());
 
     /** Alle gueltigen Abmessungen, absteigend nach Volumen sortiert. */
     private static final List<int[]> VALID_DIMS = new ArrayList<>();

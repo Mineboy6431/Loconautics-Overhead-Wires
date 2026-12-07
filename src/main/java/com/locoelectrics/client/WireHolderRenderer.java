@@ -21,6 +21,10 @@ public class WireHolderRenderer implements BlockEntityRenderer<WireHolderBlockEn
 
     public WireHolderRenderer(BlockEntityRendererProvider.Context context) {}
 
+    public net.minecraft.world.phys.AABB getRenderBoundingBox(WireHolderBlockEntity be) {
+        return be.getRenderBoundingBox();
+    }
+
     @Override
     public boolean shouldRenderOffScreen(WireHolderBlockEntity be) {
         return true;
