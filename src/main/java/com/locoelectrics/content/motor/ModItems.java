@@ -33,4 +33,7 @@ public class ModItems {
             ITEMS.register("pantograph_medium", () -> new BlockItem(ModBlocks.PANTOGRAPH_MEDIUM.get(), new Item.Properties()));
     public static final DeferredItem<BlockItem> PANTOGRAPH_LARGE =
             ITEMS.register("pantograph_large", () -> new BlockItem(ModBlocks.PANTOGRAPH_LARGE.get(), new Item.Properties()));
+
+    public static final DeferredItem<BlockItem> BATTERY =
+            ITEMS.register("battery", () -> new BlockItem(ModBlocks.BATTERY.get(), new Item.Properties()));
 }

@@ -15,5 +15,7 @@
   "message.locoelectrics.wire_cancel": "Abgebrochen",
   "message.locoelectrics.wire_too_far": "Halter sind zu weit entfernt (max. 32 Blöcke)",
   "message.locoelectrics.wire_exists": "Diese Halter sind bereits verbunden",
-  "message.locoelectrics.wire_removed": "Drähte entfernt"
+  "message.locoelectrics.wire_removed": "Drähte entfernt",
+  "block.locoelectrics.battery": "Multiblock-Batterie",
+  "message.locoelectrics.battery_status": "Batterie %3$s: %1$s / %2$s FE"
 }

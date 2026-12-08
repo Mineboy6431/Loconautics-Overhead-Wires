@@ -28,6 +28,17 @@ Nicht passende Formen bleiben getrennt, erst ein vollständiger gültiger Quader
 - Beim Umgruppieren (Block setzen/entfernen) geht der FE-Puffer teilweise verloren.
 - Noch keine Connected Textures, jeder Block sieht einzeln aus.
 
+## Multiblock-Batterie
+
+Benachbarte Batterieblöcke schließen sich wie beim modularen Motor zu Quadern zusammen: Quadrat bis 3x3, Länge bis 9,
+also von 1x1x1 bis 3x3x9. Nur vollständig gefüllte, gültige Quader verbinden sich, sonst bleiben die Blöcke einzeln.
+
+- Pro Block: 4.000.000 FE Kapazität und 5.000 FE/t Ein- und Ausgabe (`BatteryStats.java`), Gesamtwerte = Blockanzahl x Wert (3x3x9: 324 Mio. FE).
+- FE geht in jeden Block hinein und wird an angrenzende Abnehmer abgegeben (z. B. Motoren), aber nicht an andere Batterien.
+- Ladestand als Balken auf der Textur (0 bis 4 Segmente). Rechtsklick zeigt Füllstand und Größe.
+- Beim Umgruppieren bleibt die Energie anteilig erhalten; der entfernte Block nimmt seinen Anteil mit.
+- Typische Kette: Stromabnehmer -> Batterie -> Motor (jeweils direkt aneinander).
+
 ## Oberleitungen und Stromabnehmer
 
 **Aufbau der Leitung:** Mast (`Catenary Mast`) stapeln, oben einen `Catenary Holder` setzen (Arm zeigt in Blickrichtung,

@@ -1,6 +1,7 @@
 package com.locoelectrics.content.motor;
 
 import com.locoelectrics.LocoElectrics;
+import com.locoelectrics.content.battery.BatteryBlockEntity;
 import com.locoelectrics.content.catenary.WireHolderBlockEntity;
 import com.locoelectrics.content.modular.ModularMotorBlockEntity;
 import com.locoelectrics.content.pantograph.PantographBlockEntity;
@@ -37,4 +38,9 @@ public class ModBlockEntities {
                     ModBlocks.PANTOGRAPH_SMALL.get(),
                     ModBlocks.PANTOGRAPH_MEDIUM.get(),
                     ModBlocks.PANTOGRAPH_LARGE.get()).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<BatteryBlockEntity>> BATTERY =
+            BLOCK_ENTITIES.register("battery", () -> BlockEntityType.Builder.of(
+                    BatteryBlockEntity::new,
+                    ModBlocks.BATTERY.get()).build(null));
 }

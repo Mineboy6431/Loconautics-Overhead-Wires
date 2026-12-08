@@ -22,6 +22,7 @@ public class ModTabs {
                         output.accept(ModItems.MOTOR_MEDIUM.get());
                         output.accept(ModItems.MOTOR_LARGE.get());
                         output.accept(ModItems.MODULAR_MOTOR.get());
+                        output.accept(ModItems.BATTERY.get());
                         output.accept(ModItems.PANTOGRAPH_SMALL.get());
                         output.accept(ModItems.PANTOGRAPH_MEDIUM.get());
                         output.accept(ModItems.PANTOGRAPH_LARGE.get());

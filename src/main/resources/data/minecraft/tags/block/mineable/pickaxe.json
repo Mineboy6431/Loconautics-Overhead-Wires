@@ -8,6 +8,7 @@
     "locoelectrics:catenary_holder",
     "locoelectrics:pantograph_small",
     "locoelectrics:pantograph_medium",
-    "locoelectrics:pantograph_large"
+    "locoelectrics:pantograph_large",
+    "locoelectrics:battery"
   ]
 }

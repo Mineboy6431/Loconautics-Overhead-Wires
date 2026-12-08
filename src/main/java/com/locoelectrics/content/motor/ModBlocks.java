@@ -1,6 +1,7 @@
 package com.locoelectrics.content.motor;
 
 import com.locoelectrics.LocoElectrics;
+import com.locoelectrics.content.battery.BatteryBlock;
 import com.locoelectrics.content.catenary.CatenaryMastBlock;
 import com.locoelectrics.content.catenary.WireHolderBlock;
 import com.locoelectrics.content.modular.ModularMotorBlock;
@@ -35,6 +36,13 @@ public class ModBlocks {
                 .noOcclusion()
                 .requiresCorrectToolForDrops();
     }
+
+    public static final DeferredBlock<BatteryBlock> BATTERY =
+            BLOCKS.register("battery", () -> new BatteryBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.METAL)
+                    .strength(3.5f, 6.0f)
+                    .sound(SoundType.METAL)
+                    .requiresCorrectToolForDrops()));
 
     public static final DeferredBlock<CatenaryMastBlock> CATENARY_MAST =
             BLOCKS.register("catenary_mast", () -> new CatenaryMastBlock(metal()));
