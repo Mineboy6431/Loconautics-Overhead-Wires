@@ -87,4 +87,4 @@ Ohne `MODRINTH_ID` wird der Modrinth-Schritt übersprungen.
 
 ## Lizenz
 
-MIT (anpassen in `gradle.properties`).
+MIT, siehe [LICENSE](LICENSE).
