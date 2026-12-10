@@ -49,8 +49,9 @@ dann auf den anderen Halter klicken (max. 32 Blöcke, verbraucht 1 Draht). Schle
 **Aussehen:** gerader Kupfer-Fahrdraht mit leichtem Seitenversatz von Mast zu Mast, darüber ein durchhängendes Tragseil,
 dazwischen Hänger im Abstand von ca. 2,5 Blöcken. Der Fahrdraht hängt 0,15 Blöcke über der Unterkante des Halterblocks.
 
-**Strom:** Jeder Halter nimmt FE aus Nachbarblöcken an (Kabel, Generatoren, ...). Alle über Drähte verbundenen Halter teilen
-sich den Vorrat (je 200.000 FE pro Halter).
+**Strom:** Jeder Halter nimmt FE aus Nachbarblöcken an (Kabel, Generatoren, ...). Die Mastblöcke leiten eingespeiste FE an den
+Halter oben am Mast weiter, man kann also am Mastfuß einspeisen. Alle über Drähte verbundenen Halter teilen sich den Vorrat
+(je 200.000 FE pro Halter); es reicht, an einer Stelle der Leitung einzuspeisen.
 
 **Stromabnehmer** (klein / mittel / groß, nur Optik und Arbeitshöhe 1,5 / 2,2 / 3,0 Blöcke über der Sockelplatte):
 Blickrichtung beim Setzen = Fahrtrichtung. Bei Kontakt mit dem Fahrdraht schiebt der Stromabnehmer bis zu 8192 FE/t in

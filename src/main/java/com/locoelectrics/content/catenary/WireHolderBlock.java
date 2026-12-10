@@ -38,7 +38,7 @@ public class WireHolderBlock extends Block implements EntityBlock {
     private static final VoxelShape[] SHAPES = new VoxelShape[4];
 
     static {
-        VoxelShape north = Shapes.or(Block.box(6, 0, 12, 10, 14, 16), Block.box(6.5, 12, 0, 9.5, 14, 14));
+        VoxelShape north = Shapes.or(Block.box(6, 0, 6, 10, 14, 10), Block.box(6.5, 12, 0, 9.5, 14, 10));
         for (Direction d : Direction.Plane.HORIZONTAL) {
             SHAPES[d.get2DDataValue()] = rotate(north, d);
         }
@@ -78,6 +78,8 @@ public class WireHolderBlock extends Block implements EntityBlock {
 
     @Override
     public InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
+        // Nur mit leeren Haenden die Auslegerlaenge wechseln, sonst blockiert das den Draht und das Setzen von Bloecken.
+        if (!player.getMainHandItem().isEmpty() || !player.getOffhandItem().isEmpty()) return InteractionResult.PASS;
         if (!level.isClientSide) {
             level.setBlock(pos, state.cycle(ARM), Block.UPDATE_ALL);
         }

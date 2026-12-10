@@ -50,12 +50,13 @@ public class PantographRenderer implements BlockEntityRenderer<PantographBlockEn
         ps.mulPose(Axis.YP.rotationDegrees(PantographBlock.yaw(facing)));
 
         double t = size.armThickness();
-        double spacing = 0.10 + 0.04 * size.ordinal();
+        double spacing = size.frameSpacing();
         double hw = size.halfWidth();
 
         // Drehpunkt-Lager quer ueber dem Sockel
         var m = ps.last().pose();
-        ShapeDrawer.box(vc, m, pose.pivotX() - 0.05, 0, -spacing - 0.04, pose.pivotX() + 0.05, 0.10, spacing + 0.04, 60, 62, 66, shade);
+        double bracket = size.baseHalfWidth() * 0.9;
+        ShapeDrawer.box(vc, m, pose.pivotX() - 0.05, 0, -bracket, pose.pivotX() + 0.05, 0.10, bracket, 60, 62, 66, shade);
 
         for (int i = 0; i < size.barPairs(); i++) {
             double z = (i == 0 ? 1 : -1) * spacing;

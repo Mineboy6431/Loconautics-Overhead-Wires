@@ -5,9 +5,9 @@ package com.locoelectrics.content.pantograph;
  * Reichweite (Arbeitshoehe ueber der Sockelplatte), nicht in der Leistung.
  */
 public enum PantographSize {
-    SMALL("pantograph_small", 1.5, 0.45, 0.040, 1),
-    MEDIUM("pantograph_medium", 2.2, 0.60, 0.050, 2),
-    LARGE("pantograph_large", 3.0, 0.75, 0.065, 2);
+    SMALL("pantograph_small", 1.5, 0.45, 0.040, 1, 0.44, 0.10),
+    MEDIUM("pantograph_medium", 2.2, 0.60, 0.050, 2, 0.44, 0.14),
+    LARGE("pantograph_large", 3.0, 0.93, 0.065, 2, 0.75, 0.30);
 
     /** Hoehe des zusammengeklappten Kopfes ueber der Sockelplatte. */
     public static final double MIN_HEIGHT = 0.18;
@@ -23,13 +23,18 @@ public enum PantographSize {
     private final double halfWidth;
     private final double armThickness;
     private final int barPairs;
+    private final double baseHalfWidth;
+    private final double frameSpacing;
 
-    PantographSize(String id, double reach, double halfWidth, double armThickness, int barPairs) {
+    PantographSize(String id, double reach, double halfWidth, double armThickness, int barPairs,
+                   double baseHalfWidth, double frameSpacing) {
         this.id = id;
         this.reach = reach;
         this.halfWidth = halfWidth;
         this.armThickness = armThickness;
         this.barPairs = barPairs;
+        this.baseHalfWidth = baseHalfWidth;
+        this.frameSpacing = frameSpacing;
     }
 
     public String id() { return id; }
@@ -37,6 +42,10 @@ public enum PantographSize {
     public double halfWidth() { return halfWidth; }
     public double armThickness() { return armThickness; }
     public int barPairs() { return barPairs; }
+    /** Halbe Breite der Sockelplatte (quer zur Fahrtrichtung). */
+    public double baseHalfWidth() { return baseHalfWidth; }
+    /** Abstand der beiden Rahmenholme von der Mitte. */
+    public double frameSpacing() { return frameSpacing; }
     public double armLength() { return reach * 0.55; }
 
     /** Gelenkpositionen in der Seitenansicht (x vorwaerts, y aufwaerts), Ursprung = Drehpunkt-Boden. */

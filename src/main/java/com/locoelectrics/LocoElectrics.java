@@ -44,5 +44,10 @@ public class LocoElectrics {
                 Capabilities.EnergyStorage.BLOCK,
                 ModBlockEntities.BATTERY.get(),
                 (be, side) -> be.getEnergy());
+        // Mastbloecke haben keine BlockEntity: sie leiten FE an den Halter oben am Mast weiter.
+        event.registerBlock(
+                Capabilities.EnergyStorage.BLOCK,
+                (level, pos, state, be, side) -> new com.locoelectrics.content.catenary.MastEnergy(level, pos),
+                ModBlocks.CATENARY_MAST.get());
     }
 }
