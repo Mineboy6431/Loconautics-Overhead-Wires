@@ -32,6 +32,8 @@ jobs:
         with:
           modrinth-id: ${{ vars.MODRINTH_ID }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          # Aeltere Versionen nicht automatisch "un-featuren": dafuer braucht der Token das Recht "Write versions".
+          modrinth-unfeature-mode: none
           files: build/libs/*.jar
           loaders: neoforge
           game-versions: 1.21.1
